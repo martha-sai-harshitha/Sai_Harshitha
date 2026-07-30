@@ -1,6 +1,6 @@
 Hi, I'm Sai Harshitha, a CS student passionate about AI, Machine Learning, and Full-Stack Development.  
 I love experimenting with cutting-edge technologies like FastAPI, Dialogflow, and Voice AI APIs.  
-Currently, I'm exploring voice agents and conversational AI as part of my 30 Days of Voice Agents Challenge.  
+ 
 
 - 🔭 Currently working on: AI-powered chatbots & voice assistants  
 - 🌱 Learning: FastAPI, NLP, and Voice AI integrations  
